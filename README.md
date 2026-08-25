@@ -20,4 +20,4 @@ Computer chose scissors. You Win
 
 No libraries needed beyond Python's built-in `random`. Input is lowercased and trimmed, so `Rock` and `rock ` both work.
 
-Written as a practice project — nothing fancy, just me getting comfortable with conditionals and input handling.
+Written as a practice project. Just me getting comfortable with conditionals and input handling.
